@@ -4,3 +4,7 @@ Welcome to the awesome-css wiki!
 
 * https://github.com/milligram/milligram-stylus
 * https://github.com/jgthms/bulma
+
+## Style Guide
+
+* [bigcommerce/sass-style-guide](https://github.com/bigcommerce/sass-style-guide) ... Bigcommerce's naming conventions are heavily influenced by the SUIT CSS framework and align closely to Medium's thoughts on CSS.
