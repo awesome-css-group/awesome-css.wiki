@@ -2,8 +2,8 @@ Welcome to the awesome-css wiki!
 
 ## Frameworks
 
-| Name | URL | Responsive | License | 
-|:---- |:--- |:---------- |:--------|
+| Name | Responsive | License | 
+|:---- |:---------- |:--------|
 | [Bootstrap](http://getbootstrap.com/) | ○ | MIT |
 | [Pure](http://purecss.io/) | ○ | Yahoo BSD |
 | [Foundation](http://foundation.zurb.com/) | ○ | MIT |
