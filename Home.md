@@ -29,6 +29,10 @@ Welcome to the awesome-css wiki!
 | [Milligram](https://github.com/milligram/milligram-stylus) | ○ | MIT |
 | [bulma](https://github.com/jgthms/bulma) | ○ | MIT |
 
+**References**
+
+* [Styleguide & Boilerplate Patterns : By Framework](https://docs.google.com/spreadsheets/d/1tZYPnzLG0y51QinLxrV97Xflzr2MbTqwWNvaHYN04BE/htmlview?sle=true#gid=0)
+
 ## Style Guide 
 
 * [bigcommerce/sass-style-guide](https://github.com/bigcommerce/sass-style-guide) ... Bigcommerce's naming conventions are heavily influenced by the SUIT CSS framework and align closely to Medium's thoughts on CSS.
