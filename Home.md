@@ -40,3 +40,7 @@ Welcome to the awesome-css wiki!
 ## CSS in JS
 
 * [CSJS](https://github.com/rtsao/csjs) ... CSJS allows you to write modular, scoped CSS with valid JavaScript.
+
+## Parser
+
+* https://github.com/tonyganch/gonzales-pe
